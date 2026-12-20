@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T15:24:51Z",
+  "generatedAt": "2026-12-20T15:45:31Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/",
   "modules": [
     {
@@ -47,6 +47,15 @@
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/huya.notvmodule",
       "size": 67906,
       "sha256": "c8e7dd3e931d88d0691a6988a1acebeca7c30ba1bb86310c858f1f6be56d1a7b"
+    },
+    {
+      "id": "madou",
+      "name": "madou",
+      "version": "1.0.0",
+      "file": "packages/madou.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/madou.notvmodule",
+      "size": 75898,
+      "sha256": "32a5eac0aada409d64d88b0655645777c4766f7d4924b8d160bf2d9a18e22689"
     },
     {
       "id": "mytv",
