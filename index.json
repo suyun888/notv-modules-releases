@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T15:08:27Z",
+  "generatedAt": "2026-12-20T15:20:48Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/",
   "modules": [
     {
@@ -29,6 +29,15 @@
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/huangguo.notvmodule",
       "size": 182989,
       "sha256": "a0a9d089489fdeb0cf56da2f13db5413113dc04b8e6082cde06fbdb5f376206f"
+    },
+    {
+      "id": "hentaimama",
+      "name": "hentaimama",
+      "version": "1.0.0",
+      "file": "packages/hentaimama.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/hentaimama.notvmodule",
+      "size": 95078,
+      "sha256": "584b2a5e81304cd299c0a2ed722ac7452ef708c8aac4b2f29040600e4a2853da"
     },
     {
       "id": "huya",
