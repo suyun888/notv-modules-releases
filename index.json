@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T15:54:30Z",
+  "generatedAt": "2026-12-20T17:18:56Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/",
   "modules": [
     {
@@ -33,11 +33,11 @@
     {
       "id": "hentaimama",
       "name": "hentaimama",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "packages/hentaimama.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/hentaimama.notvmodule",
-      "size": 95078,
-      "sha256": "584b2a5e81304cd299c0a2ed722ac7452ef708c8aac4b2f29040600e4a2853da"
+      "size": 95079,
+      "sha256": "a51ec8fec2cea9fcee9789a7c2f3b4776e45c642431134c4ffec4c533ebc499e"
     },
     {
       "id": "huya",
@@ -51,20 +51,20 @@
     {
       "id": "madou",
       "name": "madou",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "file": "packages/madou.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/madou.notvmodule",
-      "size": 75951,
-      "sha256": "21815c4ad85699fecc28b9ad53bb0e3ba4584f79997ab58fb42568259e19bd62"
+      "size": 75952,
+      "sha256": "71c5532fb98280283b29cf5d3d84e883330e3b8a58626476575ba0246e22641a"
     },
     {
       "id": "mytv",
       "name": "mytv",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "packages/mytv.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/mytv.notvmodule",
-      "size": 42801,
-      "sha256": "0abdd6c8290825f479999b0a4c3c10ffd05d86fc04de7e3f709130bdc5012123"
+      "size": 42802,
+      "sha256": "fee3c1d73fdfdcde75891d67d814087070d90652c09d6ca7062cbfb69b875eb7"
     },
     {
       "id": "tencent",
