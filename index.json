@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "generatedAt": "2026-12-20T15:08:27Z",
+  "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/",
+  "modules": [
+    {
+      "id": "bilibili",
+      "name": "bilibili",
+      "version": "1.0.0",
+      "file": "packages/bilibili.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/bilibili.notvmodule",
+      "size": 91698,
+      "sha256": "49efd2547f55887d2022ae2ed98ad68e0eea3917e95e88ac9dcffec0f7f383d6"
+    },
+    {
+      "id": "hongguo",
+      "name": "hongguo",
+      "version": "1.0.0",
+      "file": "packages/hongguo.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/hongguo.notvmodule",
+      "size": 49773,
+      "sha256": "07b41eb51b4c508ae1000140db46b0e6499ebb031857fc6a74558504888ca875"
+    },
+    {
+      "id": "huangguo",
+      "name": "huangguo",
+      "version": "1.1.0",
+      "file": "packages/huangguo.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/huangguo.notvmodule",
+      "size": 182989,
+      "sha256": "a0a9d089489fdeb0cf56da2f13db5413113dc04b8e6082cde06fbdb5f376206f"
+    },
+    {
+      "id": "huya",
+      "name": "huya",
+      "version": "1.2.2",
+      "file": "packages/huya.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/huya.notvmodule",
+      "size": 67906,
+      "sha256": "c8e7dd3e931d88d0691a6988a1acebeca7c30ba1bb86310c858f1f6be56d1a7b"
+    },
+    {
+      "id": "mytv",
+      "name": "mytv",
+      "version": "1.0.0",
+      "file": "packages/mytv.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/mytv.notvmodule",
+      "size": 42801,
+      "sha256": "0abdd6c8290825f479999b0a4c3c10ffd05d86fc04de7e3f709130bdc5012123"
+    },
+    {
+      "id": "tencent",
+      "name": "tencent",
+      "version": "1.0.0",
+      "file": "packages/tencent.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/tencent.notvmodule",
+      "size": 113493,
+      "sha256": "d3064357c1920a69fe21cdc0d6d8eb23d7e2d439162f68c9d419316bd71892c0"
+    },
+    {
+      "id": "notv-ai-pet",
+      "name": "ai-pet",
+      "version": "0.2.4",
+      "file": "packages/ai-pet.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/ai-pet.notvmodule",
+      "size": 709888,
+      "sha256": "790e1d4261d109d71d1e45a7576d2915657c64b72a400d67eda586f76986b80b"
+    }
+  ]
+}
