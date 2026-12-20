@@ -78,11 +78,11 @@
     {
       "id": "notv-ai-pet",
       "name": "ai-pet",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "file": "packages/ai-pet.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/ai-pet.notvmodule",
-      "size": 709888,
-      "sha256": "790e1d4261d109d71d1e45a7576d2915657c64b72a400d67eda586f76986b80b"
+      "size": 709892,
+      "sha256": "42d0d94ab687c7c79feb845104f13f53a34ffe674f051797d4b33b37e10bedea"
     }
   ]
 }

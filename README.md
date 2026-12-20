@@ -33,6 +33,6 @@ index.json 包含每个模块的 id、版本、文件路径、大小和 SHA-256�
 | 麻豆社 | packages/madou.notvmodule | 1.0.2 |
 | myTV SUPER | packages/mytv.notvmodule | 1.0.0 |
 | 腾讯视频 | packages/tencent.notvmodule | 1.0.0 |
-| AI宠物（豆包） | packages/ai-pet.notvmodule | 0.2.4 |
+| 口水包（豆包） | packages/ai-pet.notvmodule | 0.2.5 |
 
 .notvmodule 为 UTF-8 JSON 包，内含模块清单与可读的模块源码文本；请勿把 Cookie、令牌或个人订阅地址放进模块包。
