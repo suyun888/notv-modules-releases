@@ -1,5 +1,8 @@
 # Notv Modules Releases
 
+> 发布规则：模块源码只保存在私密仓库 suyun888/notv-modules；本公开仓库只发布打包后的 .notvmodule 文件、索引和校验值，不存放源码目录。
+
+
 Notv tvOS 模块的公开更新包仓库。模块源码仍在私有仓库维护，这里只发布已打包的模块文件，供 Notv 自动更新使用。
 
 ## 更新方式
