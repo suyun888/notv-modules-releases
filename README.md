@@ -21,18 +21,20 @@ Notv tvOS 模块的公开更新包仓库。模块源码仍在私有仓库维护�
 
 index.json 包含每个模块的 id、版本、文件路径、大小和 SHA-256。
 
+哔哩哔哩 1.0.3 与腾讯视频 1.0.4 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。更新后请重新进入模块或重新导入。
+
 ## 当前版本
 
 | 模块 | 文件 | 版本 |
 | --- | --- | --- |
-| 哔哩哔哩 | packages/bilibili.notvmodule | 1.0.2 |
+| 哔哩哔哩 | packages/bilibili.notvmodule | 1.0.3 |
 | 红果短剧 | packages/hongguo.notvmodule | 1.0.1 |
 | 黄果短剧 | packages/huangguo.notvmodule | 1.1.0 |
 | Hentaimama | packages/hentaimama.notvmodule | 1.0.1 |
 | 虎牙直播 | packages/huya.notvmodule | 1.3.0 |
 | 麻豆社 | packages/madou.notvmodule | 1.0.3 |
 | myTV SUPER | packages/mytv.notvmodule | 1.0.1 |
-| 腾讯视频 | packages/tencent.notvmodule | 1.0.0 |
+| 腾讯视频 | packages/tencent.notvmodule | 1.0.4 |
 | 口水包（豆包） | packages/ai-pet.notvmodule | 0.2.7 |
 
 .notvmodule 为 UTF-8 JSON 包，内含模块清单与可读的模块源码文本；请勿把 Cookie、令牌或个人订阅地址放进模块包。
