@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-21T08:14:18Z",
+  "generatedAt": "2026-12-22T09:37:53Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/",
   "modules": [
     {
@@ -69,11 +69,11 @@
     {
       "id": "tencent",
       "name": "tencent",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file": "packages/tencent.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/tencent.notvmodule",
-      "size": 113493,
-      "sha256": "d3064357c1920a69fe21cdc0d6d8eb23d7e2d439162f68c9d419316bd71892c0"
+      "size": 114126,
+      "sha256": "d175153b69a3743fb3f1ea36982a710c08d3d8686b0f870c51df630b94553d2b"
     },
     {
       "id": "notv-ai-pet",
