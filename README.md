@@ -21,13 +21,13 @@ Notv tvOS 模块的公开更新包仓库。模块源码仍在私有仓库维护�
 
 index.json 包含每个模块的 id、版本、文件路径、大小和 SHA-256。
 
-哔哩哔哩 1.0.4 与腾讯视频 1.0.5 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。哔哩哔哩会员最高清晰度（1080P+/4K）通过模块本机 HLS 代理输出；腾讯视频自动选择片源最高可用清晰度，避免 4K 请求回退成 720P。更新后请重新进入模块或重新导入。
+哔哩哔哩 1.0.5 与腾讯视频 1.0.5 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。哔哩哔哩会员最高清晰度（1080P+/4K）通过模块本机 HLS 代理输出，播放拉取并发调整为 4 路；腾讯视频自动选择片源最高可用清晰度，避免 4K 请求回退成 720P。更新后请重新进入模块或重新导入。
 
 ## 当前版本
 
 | 模块 | 文件 | 版本 |
 | --- | --- | --- |
-| 哔哩哔哩 | packages/bilibili.notvmodule | 1.0.4 |
+| 哔哩哔哩 | packages/bilibili.notvmodule | 1.0.5 |
 | 红果短剧 | packages/hongguo.notvmodule | 1.0.1 |
 | 黄果短剧 | packages/huangguo.notvmodule | 1.1.0 |
 | Hentaimama | packages/hentaimama.notvmodule | 1.0.1 |
