@@ -28,7 +28,7 @@ index.json 包含每个模块的 id、版本、文件路径、大小和 SHA-256�
 | 模块 | 文件 | 版本 |
 | --- | --- | --- |
 | 哔哩哔哩 | packages/bilibili.notvmodule | 1.0.7 |
-| 红果短剧 | packages/hongguo.notvmodule | 1.0.1 |
+| 红果短剧 | packages/hongguo.notvmodule | 1.0.2 |
 | 黄果短剧 | packages/huangguo.notvmodule | 1.1.0 |
 | Hentaimama | packages/hentaimama.notvmodule | 1.0.1 |
 | 虎牙直播 | packages/huya.notvmodule | 1.3.0 |
