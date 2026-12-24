@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-24T14:07:05Z",
+  "generatedAt": "2026-12-24T14:31:29Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/",
   "modules": [
     {
@@ -33,29 +33,29 @@
     {
       "id": "hentaimama",
       "name": "hentaimama",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "packages/hentaimama.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/hentaimama.notvmodule",
-      "size": 95079,
-      "sha256": "a51ec8fec2cea9fcee9789a7c2f3b4776e45c642431134c4ffec4c533ebc499e"
+      "size": 324209,
+      "sha256": "ac50c007e6d71f3edc0e8aacb0893bd27464e2ce7c827b25af339215982eedee"
     },
     {
       "id": "huya",
       "name": "huya",
-      "version": "1.3.0",
+      "version": "1.3.2",
       "file": "packages/huya.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/huya.notvmodule",
-      "size": 88762,
-      "sha256": "1a90a1ce9da9ced290a6d8a92c62bf7ce59e7d8fb27aa989828181c004e4f3c7"
+      "size": 323000,
+      "sha256": "0d7babd5e01191fead2f993f772c7608bef0bac9993966dd40a1f22c088e94da"
     },
     {
       "id": "madou",
       "name": "madou",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "file": "packages/madou.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/madou.notvmodule",
-      "size": 75952,
-      "sha256": "71c5532fb98280283b29cf5d3d84e883330e3b8a58626476575ba0246e22641a"
+      "size": 305744,
+      "sha256": "b37cb6e4ea694756e9fc2ab5790f8c5210b55fcabea7846efed0e370f212ea9b"
     },
     {
       "id": "mytv",
@@ -92,6 +92,15 @@
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/bdj-menu.notvmodule",
       "size": 133148,
       "sha256": "3e1a8f37cce1d96f93a80e4fa69dd71dc8aec4f5f680d0c51f401bcceb896e88"
+    },
+    {
+      "id": "music",
+      "name": "music",
+      "version": "1.1.1",
+      "file": "packages/music.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-releases/main/packages/music.notvmodule",
+      "size": 297471,
+      "sha256": "45319c5d72f61c29702c1ad69e9ac1834f6c1bdf0aeac047fda27c23eb459637"
     }
   ]
 }
