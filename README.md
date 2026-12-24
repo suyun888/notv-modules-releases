@@ -36,5 +36,6 @@ index.json 包含每个模块的 id、版本、文件路径、大小和 SHA-256�
 | myTV SUPER | packages/mytv.notvmodule | 1.0.1 |
 | 腾讯视频 | packages/tencent.notvmodule | 1.0.9 |
 | 口水包（豆包） | packages/ai-pet.notvmodule | 0.2.7 |
+| XPTV 点播 | packages/xptv.notvmodule | 1.1.0 |
 
 .notvmodule 为 UTF-8 JSON 包，内含模块清单与可读的模块源码文本；请勿把 Cookie、令牌或个人订阅地址放进模块包。
